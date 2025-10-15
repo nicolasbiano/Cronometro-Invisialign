@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronometro Aparelho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="cronometro">
+            <img src="fotos/alarm-clock-regular-full.svg" alt="Alarme"width="30" height="30">
+            Cronometro Uso do Aparelho</h1>
+        <p id="meta">Meta Diária: 22 Horas de Uso</p>
+    </header>
+
+    <section id="usoatual">
+        <h2>Tempo de uso hoje</h2>
+        <span class="time-display">
+            <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+        </span>
+    </section>
+
+    <section id="semuso">
+        <h2>Tempo sem usar hoje</h2>
+        <span class="time-display">
+            <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+        </span>
+    </section>
+
+    <section id="pausa">
+        <h2>Pausa Atual</h2>
+        <span class="time-display">
+            <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+        </span>
+    </section>
+    
+    <section id="controle">
+        <button aria-label="Iniciar pausa">Iniciar Pausa</button>
+        <button aria-label="Resetar contagem do dia">Resetar Dia</button>
+    </section>
+
+    <section id="progresso">
+        <h2>Progresso da Meta Diaria</h2>
+        <div id="rest">
+            <h3>Tempo Restante para Meta</h3>
+            <span class="time-display">
+                <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+            </span>
+        </div>
+        <div id="uso">
+            <h3>Uso Atual</h3>
+            <span class="time-display">
+                <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+            </span>
+        </div>
+    </section>
+
+    <section id="pausas">
+        <h2>Tempo Disponível para Pausas</h2>
+        <div class="pausas-info">
+            <div>
+                <h3>Tempo Total Disponível hoje</h3>
+                <span class="time-display">
+                    <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+                </span>
+            </div>
+
+            <div>
+                <h3>Já Usado em Pausas</h3>
+                <span class="time-display">
+                    <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+                </span>
+            </div>
+
+            <div>
+                <h3>Tempo Restante para Pausas</h3>
+                <span class="time-display">
+                    <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+                </span>
+            </div>
+        </div>
+        
+        <h3>Sugestão de Divisão</h3>
+        <ul class="sugestoes-pausas">
+            <li>
+                <p>4 Pausas iguais</p>
+                <span class="time-display">
+                    <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+                </span>
+            </li>
+            <li>
+                <p>3 Pausas iguais</p>
+                <span class="time-display">
+                    <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+                </span>
+            </li>
+            <li>
+                <p>2 Pausas iguais</p>
+                <span class="time-display">
+                    <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+                </span>
+            </li>
+        </ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
