@@ -5,19 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cronometro Aparelho</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&family=Titan+One&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
         <h1 id="cronometro">
             <img src="fotos/alarm-clock-regular-full.svg" alt="Alarme"width="30" height="30">
-            Cronometro Uso do Aparelho</h1>
+             Cronometro Uso do Aparelho</h1>
         <p id="meta">Meta Diária: 22 Horas de Uso</p>
     </header>
 
     <section id="usoatual">
         <h2>Tempo de uso hoje</h2>
         <span class="time-display">
-            <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+            <span class="hours" id="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
         </span>
     </section>
 
@@ -32,13 +33,12 @@
         <h2>Pausa Atual</h2>
         <span class="time-display">
             <span class="hours">00</span>:<span class="minutes">00</span>:<span class="seconds">00</span>
+                <button class="btnstart">Começar Pausa</button>
+                <button class="btnpause">Terminar Pausa</button>
+                <button class="btnreset">Resetar Pausa</button>
         </span>
     </section>
     
-    <section id="controle">
-        <button aria-label="Iniciar pausa">Iniciar Pausa</button>
-        <button aria-label="Resetar contagem do dia">Resetar Dia</button>
-    </section>
 
     <section id="progresso">
         <h2>Progresso da Meta Diaria</h2>
